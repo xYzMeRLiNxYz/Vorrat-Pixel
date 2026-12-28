@@ -20,3 +20,6 @@ Läuft komplett lokal und braucht keine Zusatzpakete.
 ## Für Automationen
 `event.vorrat_<name>_meldung` mit `knapp` und `leer` (dazu `name`, `reicht`, `auf_liste`).
 `event.pflege_<name>_meldung` mit `faellig`, danach jede Woche (dazu `name`, `durchgaenge`, `knopf`).
+
+## Lizenz
+MIT, siehe `LICENSE`.
