@@ -1,0 +1,192 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vorrat Pixel",
+        "description": "Vorräte und Pflege kommen danach dazu.",
+        "data": {
+          "einkaufsliste": "Einkaufsliste",
+          "melden_ab": "Melden ab"
+        },
+        "data_description": {
+          "einkaufsliste": "Freiwillig. Dort landet, was knapp wird.",
+          "melden_ab": "Vor dieser Uhrzeit und nach 21 Uhr bleibt es ruhig."
+        }
+      },
+      "reconfigure": {
+        "title": "Allgemeines",
+        "data": {
+          "einkaufsliste": "Einkaufsliste",
+          "melden_ab": "Melden ab"
+        },
+        "data_description": {
+          "einkaufsliste": "Freiwillig. Dort landet, was knapp wird.",
+          "melden_ab": "Vor dieser Uhrzeit und nach 21 Uhr bleibt es ruhig."
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Gespeichert.",
+      "single_instance_allowed": "Vorrat Pixel ist schon eingerichtet. Weiteres kommt dort über „Vorrat hinzufügen“ und „Pflege hinzufügen“ dazu."
+    }
+  },
+  "config_subentries": {
+    "vorrat": {
+      "entry_type": "Vorrat",
+      "initiate_flow": {
+        "user": "Vorrat hinzufügen",
+        "reconfigure": "Vorrat ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Vorrat hinzufügen",
+          "data": {
+            "name": "Name",
+            "bestand": "Jetzt da",
+            "einheit": "Gemessen in",
+            "packung": "Eine Packung enthält",
+            "je_mal": "Verbrauch je Mal",
+            "knapp_ab": "Knapp, wenn es nur noch reicht für",
+            "zaehlt_mit": "Zählt mit bei",
+            "meldungen": "Bei diesen Meldungen"
+          },
+          "data_description": {
+            "name": "So steht es später auf der Einkaufsliste.",
+            "je_mal": "Zum Beispiel 1 Tab oder 70 ml.",
+            "knapp_ab": "Anzahl der Male.",
+            "zaehlt_mit": "Freiwillig, zum Beispiel „Meldung“ eines Geräts aus dem Geräte-Wächter oder ein Knopf. Ohne zählst du von Hand.",
+            "meldungen": "„fertig“ passt für den Geräte-Wächter. Bei Knöpfen egal."
+          }
+        },
+        "reconfigure": {
+          "title": "Vorrat ändern",
+          "data": {
+            "name": "Name",
+            "bestand": "Jetzt da",
+            "einheit": "Gemessen in",
+            "packung": "Eine Packung enthält",
+            "je_mal": "Verbrauch je Mal",
+            "knapp_ab": "Knapp, wenn es nur noch reicht für",
+            "zaehlt_mit": "Zählt mit bei",
+            "meldungen": "Bei diesen Meldungen"
+          },
+          "data_description": {
+            "name": "So steht es später auf der Einkaufsliste.",
+            "je_mal": "Zum Beispiel 1 Tab oder 70 ml.",
+            "knapp_ab": "Anzahl der Male.",
+            "zaehlt_mit": "Freiwillig, zum Beispiel „Meldung“ eines Geräts aus dem Geräte-Wächter oder ein Knopf. Ohne zählst du von Hand.",
+            "meldungen": "„fertig“ passt für den Geräte-Wächter. Bei Knöpfen egal."
+          }
+        }
+      },
+      "error": {
+        "name": "Bitte etwas eintragen.",
+        "groesser_null": "Bitte mehr als 0 eintragen."
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert."
+      }
+    },
+    "pflege": {
+      "entry_type": "Pflege",
+      "initiate_flow": {
+        "user": "Pflege hinzufügen",
+        "reconfigure": "Pflege ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Pflege hinzufügen",
+          "data": {
+            "name": "Name",
+            "nach": "Steht an nach",
+            "gezaehlt": "Davon schon gezählt",
+            "zaehlt_mit": "Zählt mit bei",
+            "meldungen": "Bei diesen Meldungen"
+          },
+          "data_description": {
+            "name": "Zum Beispiel „Flusensieb reinigen“.",
+            "nach": "Anzahl der Durchgänge. Bitte nach Anleitung des Geräts, hier ist nichts vorgegeben.",
+            "zaehlt_mit": "Freiwillig, zum Beispiel „Meldung“ eines Geräts aus dem Geräte-Wächter oder ein Knopf. Ohne zählst du von Hand.",
+            "meldungen": "„fertig“ passt für den Geräte-Wächter. Bei Knöpfen egal."
+          }
+        },
+        "reconfigure": {
+          "title": "Pflege ändern",
+          "data": {
+            "name": "Name",
+            "nach": "Steht an nach",
+            "gezaehlt": "Davon schon gezählt",
+            "zaehlt_mit": "Zählt mit bei",
+            "meldungen": "Bei diesen Meldungen"
+          },
+          "data_description": {
+            "name": "Zum Beispiel „Flusensieb reinigen“.",
+            "nach": "Anzahl der Durchgänge. Bitte nach Anleitung des Geräts, hier ist nichts vorgegeben.",
+            "zaehlt_mit": "Freiwillig, zum Beispiel „Meldung“ eines Geräts aus dem Geräte-Wächter oder ein Knopf. Ohne zählst du von Hand.",
+            "meldungen": "„fertig“ passt für den Geräte-Wächter. Bei Knöpfen egal."
+          }
+        }
+      },
+      "error": {
+        "name": "Bitte etwas eintragen.",
+        "groesser_null": "Bitte mehr als 0 eintragen."
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "gut": "Alles gut",
+          "bald": "Wird knapp",
+          "faellig": "Jetzt dran"
+        }
+      },
+      "reicht": {
+        "name": "Reicht noch",
+        "unit_of_measurement": "Mal"
+      },
+      "leer_am": {
+        "name": "Leer etwa am"
+      },
+      "noch": {
+        "name": "Durchgänge bis dahin",
+        "unit_of_measurement": "Mal"
+      }
+    },
+    "button": {
+      "genommen": {
+        "name": "Eins genommen"
+      },
+      "packung": {
+        "name": "Neue Packung"
+      },
+      "erledigt": {
+        "name": "Erledigt"
+      }
+    },
+    "number": {
+      "bestand": {
+        "name": "Bestand"
+      }
+    },
+    "event": {
+      "meldung": {
+        "name": "Meldung",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "knapp": "Wird knapp",
+              "leer": "Ist leer",
+              "faellig": "Steht an"
+            }
+          }
+        }
+      }
+    }
+  }
+}

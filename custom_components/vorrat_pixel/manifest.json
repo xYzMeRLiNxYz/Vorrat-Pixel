@@ -1,0 +1,19 @@
+{
+  "domain": "vorrat_pixel",
+  "name": "Vorrat Pixel",
+  "after_dependencies": [
+    "geraete_waechter",
+    "todo"
+  ],
+  "codeowners": [
+    "@xYzMeRLiNxYz"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/xYzMeRLiNxYz/Vorrat-Pixel",
+  "integration_type": "hub",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/xYzMeRLiNxYz/Vorrat-Pixel/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}
