@@ -1,4 +1,4 @@
-# Vorrat Pixel 1.0.0
+# Vorrat Pixel 1.1.0
 
 Verbrauchsmaterial und Pflege, die sich selbst mitzählen: Tabs, Waschmittel, Katzenstreu, Flusensieb.
 Läuft komplett lokal und braucht keine Zusatzpakete.
@@ -20,6 +20,9 @@ Läuft komplett lokal und braucht keine Zusatzpakete.
 ## Für Automationen
 `event.vorrat_<name>_meldung` mit `knapp` und `leer` (dazu `name`, `reicht`, `auf_liste`).
 `event.pflege_<name>_meldung` mit `faellig`, danach jede Woche (dazu `name`, `durchgaenge`, `knopf`).
+
+## Fehlersuche
+Bei der Integration unter ⋮ „Diagnose herunterladen“. Drin stehen Einstellungen und Stand, aber keine Namen.
 
 ## Lizenz
 MIT, siehe `LICENSE`.

@@ -101,6 +101,16 @@ class Zentrale:
             for k, x in self.dinge.items()
         })
 
+    def diagnose(self) -> dict[str, Any]:
+        """Stand für die Fehlersuche."""
+        return {
+            k: {n: getattr(x, n) for n in LAUFEND[type(x)]} | {
+                "reicht": x.reicht() if isinstance(x, Vorrat) else None,
+                "quellen": {e: {"gezaehlt_bis": g, "jetzt": s.state if (s := self.hass.states.get(e)) else None} for e, g in self._gesehen[k].items()},
+            }
+            for k, x in self.dinge.items()
+        }
+
     # ---- Zählen
 
     @callback
